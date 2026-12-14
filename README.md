@@ -3,8 +3,7 @@
 Sarjana S1 Sistem Informasi  
 Tertarik pada: Data Analysis dan Web Development
 Project terakhir: [Dokumentasi Analisis Skripsi](https://github.com/AdilahKf/netropolis-system-analysis-docs.git)
-
-[Portofolio](https://adilahkf.github.io/)
+- [Portofolio](https://adilahkf.github.io/)
 
 ## Proyek
 - [Retail Analisis - Dashboard](https://github.com/AdilahKf/retail-sales-analysis)
