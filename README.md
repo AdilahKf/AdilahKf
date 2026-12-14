@@ -9,7 +9,7 @@ Saya tertarik mengubah data menjadi insight yang bermanfaat serta membangun apli
 
 ## Portofolio
 
-Kunjungi portofolio saya di [adilahkf.github.io](https://adilahkf.github.io/).
+Kunjungi portofolio saya di [Hire-Me](https://adilahkf.github.io/).
 
 ## Proyek
 
